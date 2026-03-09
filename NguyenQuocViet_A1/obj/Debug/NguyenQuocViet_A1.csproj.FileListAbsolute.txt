@@ -1,0 +1,15 @@
+C:\Users\viet\Desktop\NguyenQuocViet_A1\obj\Debug\NguyenQuocViet_A1.csproj.AssemblyReference.cache
+C:\Users\viet\Desktop\NguyenQuocViet_A1\obj\Debug\NguyenQuocViet_A1.FrmQLSV.resources
+C:\Users\viet\Desktop\NguyenQuocViet_A1\obj\Debug\NguyenQuocViet_A1.FrmSinhVien.resources
+C:\Users\viet\Desktop\NguyenQuocViet_A1\obj\Debug\NguyenQuocViet_A1.Properties.Resources.resources
+C:\Users\viet\Desktop\NguyenQuocViet_A1\obj\Debug\NguyenQuocViet_A1.csproj.GenerateResource.cache
+C:\Users\viet\Desktop\NguyenQuocViet_A1\obj\Debug\NguyenQuocViet_A1.csproj.CoreCompileInputs.cache
+C:\Users\viet\Desktop\NguyenQuocViet_A1\bin\Debug\NguyenQuocViet_A1.exe.config
+C:\Users\viet\Desktop\NguyenQuocViet_A1\bin\Debug\NguyenQuocViet_A1.exe
+C:\Users\viet\Desktop\NguyenQuocViet_A1\bin\Debug\NguyenQuocViet_A1.pdb
+C:\Users\viet\Desktop\NguyenQuocViet_A1\obj\Debug\NguyenQuocViet_A1.exe
+C:\Users\viet\Desktop\NguyenQuocViet_A1\obj\Debug\NguyenQuocViet_A1.pdb
+C:\Users\viet\Desktop\NguyenQuocViet_A1\obj\Debug\NguyenQuocViet_A1.FrmLogin.resources
+C:\Users\viet\Desktop\NguyenQuocViet_A1\obj\Debug\NguyenQuocViet_A1.FrmLop.resources
+C:\Users\viet\Desktop\NguyenQuocViet_A1\obj\Debug\NguyenQuocViet_A1.FrmMonHoc.resources
+C:\Users\viet\Desktop\NguyenQuocViet_A1\obj\Debug\NguyenQuocViet_A1.FrmTimKiem.resources
